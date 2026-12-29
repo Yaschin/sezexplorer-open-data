@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yaschin/sezexplorer-mcp",
   "title": "SEZ Explorer — Global Free Zones, Tax, Companies & Data Centres",
   "description": "Special Economic Zones, corporate footprints, data centres & Pillar Two tax with provenance.",

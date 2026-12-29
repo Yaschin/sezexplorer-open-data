@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.2/schema.json",
+  "schema_version": "v2.2",
+  "name_for_human": "SEZ Explorer",
+  "description_for_human": "Source-attributed global Special Economic Zones, corporate footprints, data centres, and OECD Pillar Two tax rules.",
+  "description_for_model": "Query SEZ Explorer's provenance-locked Special Economic Zone records, multinational corporate dossiers, data-centre zones, and OECD Pillar Two 15% QDMTT posture. Always report each metric's provenance tier and canonical sezexplorer.org URL.",
+  "contact_email": "contact@sezexplorer.org",
+  "legal_info_url": "https://sezexplorer.org/terms",
+  "privacy_policy_url": "https://sezexplorer.org/privacy",
+  "runtimes": [
+    {
+      "type": "RemoteMCPServer",
+      "spec": {
+        "url": "https://sezexplorer.org/api/mcp"
+      },
+      "auth": {
+        "type": "None"
+      }
+    },
+    {
+      "type": "OpenApi",
+      "spec": {
+        "url": "https://sezexplorer.org/openapi.json"
+      },
+      "auth": {
+        "type": "None"
+      }
+    }
+  ]
+}

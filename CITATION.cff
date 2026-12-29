@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these Special Economic Zone benchmark tables or QDMTT dataset, please cite SEZ Explorer as below."
+title: "State of the World's Special Economic Zones 2026 — Open Benchmark & Pillar Two QDMTT Dataset"
+version: "2026.12"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+url: "https://sezexplorer.org/intelligence/state-of-sezs/2026"
+repository-artifact: "https://sezexplorer.org"
+authors:
+  - family-names: "Mohabir"
+    given-names: "Yaschin"
+    affiliation: "SEZ Explorer"
+keywords:
+  - "Special Economic Zones"
+  - "Free Zones"
+  - "Foreign Direct Investment"
+  - "OECD Pillar Two"
+  - "QDMTT"

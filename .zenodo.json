@@ -1,0 +1,41 @@
+{
+  "title": "State of the World’s Special Economic Zones 2026 — Global Taxonomy, Regional Aggregates, Gold-50 Benchmark Index & OECD Pillar Two QDMTT Dataset",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Mohabir, Yaschin",
+      "affiliation": "SEZ Explorer"
+    }
+  ],
+  "description": "Open-access empirical summary tables (CC BY 4.0) from SEZ Explorer (https://sezexplorer.org), covering 8,700+ Special Economic Zones across 100+ jurisdictions: regional distribution, 11-class UNCTAD-aligned zone-type taxonomy, top national SEZ programmes, the specialist-reviewed 2026-Q2 OECD Pillar Two QDMTT enactment dataset, and the Gold Standard 50 benchmark citation index.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Special Economic Zones",
+    "Free Trade Zones",
+    "Export Processing Zones",
+    "Foreign Direct Investment",
+    "OECD Pillar Two",
+    "QDMTT",
+    "Economic Geography",
+    "Industrial Policy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sezexplorer.org/intelligence/state-of-sezs/2026",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sezexplorer.org/pillar-two",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sezexplorer.org/methodology",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

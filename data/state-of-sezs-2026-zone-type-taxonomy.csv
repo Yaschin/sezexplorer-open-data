@@ -1,0 +1,12 @@
+edition_year,zone_type_code,catalogued_zones,canonical_directory_url
+2026,industrial_park,3728,https://sezexplorer.org/zones/type/industrial-park
+2026,special_economic_zone,1449,https://sezexplorer.org/zones/type/special-economic-zone
+2026,technology_park,1381,https://sezexplorer.org/zones/type/technology-park
+2026,free_zone,1134,https://sezexplorer.org/zones/type/free-zone
+2026,enterprise_investment_zone,346,https://sezexplorer.org/zones/type/enterprise-investment-zone
+2026,export_processing_zone,191,https://sezexplorer.org/zones/type/export-processing-zone
+2026,mixed_use_zone,183,https://sezexplorer.org/zones/type/mixed-use-zone
+2026,logistics_hub,182,https://sezexplorer.org/zones/type/logistics-hub
+2026,agro_industrial_park,120,https://sezexplorer.org/zones/type/agro-industrial-park
+2026,financial_free_zone,23,https://sezexplorer.org/zones/type/financial-free-zone
+2026,energy_zone,5,https://sezexplorer.org/zones/type/energy-zone

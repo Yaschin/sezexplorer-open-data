@@ -1,0 +1,11 @@
+{
+  "name": "sezexplorer-open-data",
+  "version": "1.2.0",
+  "description": "Query Special Economic Zones, corporate zone footprints, footprint-verified data-centre zones, and OECD Pillar Two 15% QDMTT rules with mandatory 5-tier statutory provenance from SEZ Explorer.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "sezexplorer": {
+      "httpUrl": "https://sezexplorer.org/api/mcp"
+    }
+  }
+}

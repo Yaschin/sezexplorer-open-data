@@ -1,0 +1,59 @@
+{
+  "profile": "tabular-data-package",
+  "name": "sezexplorer-global-sez-benchmarks-2026",
+  "title": "State of the World's Special Economic Zones 2026 — Open Benchmark Subset & OECD Pillar Two QDMTT Dataset",
+  "description": "Open CC-BY-4.0 benchmark summary tables from SEZ Explorer (https://sezexplorer.org): regional distribution, UNCTAD-aligned zone-type taxonomy, top-20 national programmes, Gold-50 flagship benchmark index, and 197-jurisdiction OECD Pillar Two QDMTT statutory enactment tracker.",
+  "version": "2026.1.0",
+  "homepage": "https://sezexplorer.org/intelligence/state-of-sezs/2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Yaschin Mohabir",
+      "role": "author",
+      "organization": "SEZ Explorer"
+    }
+  ],
+  "resources": [
+    {
+      "name": "gold-standard-50-benchmark-index",
+      "path": "data/gold-standard-50-benchmark-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "50 globally significant benchmark Special Economic Zones and Free Zones with ISO country codes, primary regime classification, and canonical SEZ Explorer dossier URLs."
+    },
+    {
+      "name": "oecd-pillar-two-qdmtt-enactment-2026-q2",
+      "path": "data/oecd-pillar-two-qdmtt-enactment-2026-q2.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "197-jurisdiction specialist-reviewed statutory enactment table for OECD Pillar Two 15% Qualified Domestic Minimum Top-up Tax (QDMTT)."
+    },
+    {
+      "name": "state-of-sezs-2026-regional-distribution",
+      "path": "data/state-of-sezs-2026-regional-distribution.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Global Special Economic Zone census counts and shares across major world regions."
+    },
+    {
+      "name": "state-of-sezs-2026-zone-type-taxonomy",
+      "path": "data/state-of-sezs-2026-zone-type-taxonomy.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Global regime distribution across UNCTAD-aligned Special Economic Zone categories."
+    },
+    {
+      "name": "state-of-sezs-2026-top-national-programmes",
+      "path": "data/state-of-sezs-2026-top-national-programmes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Top 20 host jurisdictions by catalogued Special Economic Zone programme scale."
+    }
+  ]
+}
